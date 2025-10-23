@@ -189,7 +189,7 @@ function App() {
         <div className="card">
           <h3><BarChart3 size={20} /> Análise Quantitativa</h3>
           <img 
-            src="/images/composicao_patrimonial.png" 
+            src="/portfolio-hiroshi/images/composicao_patrimonial.png" 
             alt="Composição Patrimonial" 
             className="chart-image"
           />
@@ -318,7 +318,7 @@ function App() {
       <div className="card full-width">
         <h3>Análise de Alocação Corrigida</h3>
         <img 
-          src="/images/alocacao_alvo.png" 
+          src="/portfolio-hiroshi/images/alocacao_alvo.png" 
           alt="Alocação Atual vs Alvo" 
           className="chart-image-large"
         />
@@ -368,7 +368,7 @@ function App() {
       <div className="card full-width">
         <h3>Principais Posições - Visualização</h3>
         <img 
-          src="/images/principais_posicoes.png" 
+          src="/portfolio-hiroshi/images/principais_posicoes.png" 
           alt="Principais Posições" 
           className="chart-image-large"
         />
@@ -422,7 +422,7 @@ function App() {
         <div className="card">
           <h3>Performance Mensal 2025</h3>
           <img 
-            src="/images/performance_mensal.png" 
+            src="/portfolio-hiroshi/images/performance_mensal.png" 
             alt="Performance Mensal" 
             className="chart-image"
           />
@@ -430,7 +430,7 @@ function App() {
         <div className="card">
           <h3>Evolução Patrimonial</h3>
           <img 
-            src="/images/evolucao_patrimonial.png" 
+            src="/portfolio-hiroshi/images/evolucao_patrimonial.png" 
             alt="Evolução Patrimonial" 
             className="chart-image"
           />
